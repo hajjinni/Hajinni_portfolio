@@ -5,18 +5,16 @@ function FooterSection() {
     <footer className="site-footer" id="contact">
       <div className="footer-lead">
         <span>Get In Touch</span>
-        <h2>Poovarasan A</h2>
+        <h2>Hajjinni Shaik</h2>
         <p>
-          DevOps Engineer focused on building scalable cloud infrastructure,
-          automating deployment pipelines, and delivering secure, production-ready systems
-          with modern cloud technologies.
+          Engineering modern and scalable web solutions with a strong focus on
+          security, structure, and real-world usability.
         </p>
       </div>
 
       <div className="footer-main-grid">
         <div className="footer-contact-panel">
           <h3>Contact</h3>
-
           <div className="contact-list" data-reveal="column">
             {contactDetails.map((item, index) => (
               <a
@@ -37,8 +35,8 @@ function FooterSection() {
       </div>
 
       <div className="footer-bottom">
-        <p>Open to DevOps & Cloud Engineering opportunities</p>
-        <a href="#contact">Let’s Connect</a>
+        <p>Ready to start?</p>
+        <a href="#contact">Let&apos;s Talk</a>
       </div>
     </footer>
   );

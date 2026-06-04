@@ -5,20 +5,17 @@ function ExperienceSection() {
   return (
     <section className="content-card" id="experience">
       <SectionHeading
-        label="DevOps Journey"
+        label="Career Path"
         eyebrow="Professional Experience."
-        title="Building scalable infrastructure and automating modern deployment workflows"
-        intro="My experience spans cloud infrastructure management, CI/CD automation, containerization, Kubernetes orchestration, and production-ready deployment solutions using modern DevOps practices."
+        title="Where I've delivered technical impact"
+        intro="My background spans full-stack development, API engineering, responsive UI design, and scalable web application development."
       />
-
       <div className="timeline-item interactive-card" data-reveal="card">
         <div className="timeline-meta">
           <h3>{experience.role}</h3>
           <span>{experience.period}</span>
         </div>
-
         <p className="timeline-company">{experience.company}</p>
-
         <ul className="detail-list">
           {experience.highlights.map((highlight) => (
             <li key={highlight}>{highlight}</li>
