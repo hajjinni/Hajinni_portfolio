@@ -214,11 +214,11 @@ export const projects = [
     title: 'Real-time News Application',
     preview: 'NewsApp',
     description:
-    'A full-stack news application delivering real-time news updates with a responsive React frontend and secure Node.js backend architecture.',
+      'A full-stack news application delivering real-time news updates with a responsive React frontend and secure Node.js backend architecture.',
     highlights: [
-     'Implemented Socket.IO for live in-browser news delivery and Node-Cron for automated hourly and daily digest scheduling.',
-     'Integrated SendGrid email alerts and Web Push notifications triggered by user category preferences.',
-     'Secured the application with JWT authentication, bcrypt password hashing, and environment-based secret management.',
+      'Implemented Socket.IO for live in-browser news delivery and Node-Cron for automated hourly and daily digest scheduling.',
+      'Integrated SendGrid email alerts and Web Push notifications triggered by user category preferences.',
+      'Secured the application with JWT authentication, bcrypt password hashing, and environment-based secret management.',
     ],
     link: 'https://app-newsi.netlify.app/',
     linkLabel: 'Live Demo1',
@@ -229,7 +229,7 @@ export const projects = [
     description:
       'A secure full-stack authentication system featuring user login, registration, and password reset with email verification using React, Node.js, and JWT authentication.',
     highlights: [
-     
+
       'Implemented secure password reset workflows with email verification, JWT authentication, and bcrypt-based password encryption.',
       'Developed responsive React frontend interfaces integrated with Node.js and Express.js backend APIs for seamless authentication flows.',
       'Enhanced application security and reliability using protected routes, token validation, and environment-based configuration management.',
@@ -241,7 +241,7 @@ export const projects = [
     title: 'Recipe Finder website',
     preview: 'Recipe App',
     description:
-     ' A responsive recipe discovery application that allows users to search, explore, and view detailed meal recipes with an interactive and user-friendly interface.',
+      ' A responsive recipe discovery application that allows users to search, explore, and view detailed meal recipes with an interactive and user-friendly interface.',
     highlights: [
       'Integrated external meal APIs to provide dynamic recipe search, category filtering, and detailed cooking instructions.',
       'Built responsive React.js interfaces with reusable components, state management, and smooth navigation workflows.',
@@ -282,14 +282,12 @@ export const experience = {
   period: 'Januray 2024 - Present',
   company: 'HCL TECH',
   highlights: [
-    'Developed and maintained full-stack web applications using MongoDB, Express.js, React.js, and Node.js (MERN Stack) along with HTML5, CSS3, and JavaScript (ES6).',
-    'Built reusable and scalable React.js UI components following component-based architecture to improve maintainability.',
-    'Developed RESTful APIs using Node.js and Express.js for handling server-side logic and application data. Designed and managed MongoDB databases using Mongoose schemas and models for efficient data storage and retrieval.', 
-    'Implemented modern layouts using Flexbox and CSS Grid to ensure mobile-first responsive design. Styled applications using Tailwind CSS for consistent and efficient UI development.', 
-    'Integrated frontend React applications with backend APIs for dynamic data rendering and seamless user interaction.',
-    'Collaborated with designers and developers to build scalable, high-performance full-stack applications.',
-    'Debugged, tested, and optimized frontend and backend code to improve application performance and user experience.',
-  ],
+    'Developed and enhanced full-stack web applications using the MERN stack, contributing across both frontend and backend to deliver reliable and user-focused features.',
+    'Built reusable React.js components and responsive interfaces using Tailwind CSS, Flexbox, and CSS Grid to create consistent experiences across desktop and mobile devices.',
+    'Developed and maintained REST APIs using Node.js and Express.js, implementing authentication, input validation, and efficient database operations with MongoDB and Mongoose.',
+    'Connected frontend applications with backend services to support dynamic content, user authentication flows, form handling, and smooth data exchange across the application.',
+    'Troubleshot and fixed frontend and backend issues, improved application performance, and worked closely with team members to maintain code quality and support timely feature delivery.',
+  ]
 };
 
 export const education = {
