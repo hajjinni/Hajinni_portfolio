@@ -250,6 +250,18 @@ export const projects = [
     link: 'https://recipel-app.netlify.app/',
     linkLabel: 'Live Demo3',
   },
+  {
+    title: 'E-Commerce Platform',
+    preview: 'Marketplace App',
+    description:
+      'A full-stack MERN marketplace built as the GUVI capstone project with buyer, seller, and payment workflows assembled into a production-ready architecture.',
+    techStack: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT', 'Razorpay', 'Render'],
+    highlights: [
+      'Designed user authentication with JWT and role-based access for buyers and sellers.',
+      'Built product catalog filtering, seller listings, and order tracking for a real marketplace experience.',
+      'Deployed frontend to Netlify and backend API to Render with secure environment management.',
+    ],
+  },
 ];
 
 export const achievements = [
