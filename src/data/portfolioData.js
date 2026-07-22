@@ -214,41 +214,51 @@ export const projects = [
     title: 'Real-time News Application',
     preview: 'NewsApp',
     description:
-      'A full-stack news application delivering real-time news updates with a responsive React frontend and secure Node.js backend architecture.',
+      'A full-stack MERN news platform that delivers real-time news updates, personalized notifications, and scheduled digests through a responsive React frontend and scalable Node.js backend.',
+  techStack: [   'React',
+    'Node.js',
+    'Express',
+    'MongoDB',
+    'JWT',
+    'Socket.IO',
+    'Node-Cron',
+    'SendGrid',
+    'Render',
+  ],
     highlights: [
-      'Implemented Socket.IO for live in-browser news delivery and Node-Cron for automated hourly and daily digest scheduling.',
-      'Integrated SendGrid email alerts and Web Push notifications triggered by user category preferences.',
-      'Secured the application with JWT authentication, bcrypt password hashing, and environment-based secret management.',
-    ],
-    link: 'https://app-newsi.netlify.app/',
-    linkLabel: 'Live Demo1',
+      'Implemented Socket.IO for real-time news updates and Node-Cron for automated hourly and daily news digests.',
+    'Integrated SendGrid email alerts and Web Push notifications based on users’ preferred news categories.',
+    'Secured the application with JWT authentication, bcrypt password hashing, and environment-based configuration.',
+  ],
+    frontendRepo: 'https://github.com/hajjinni/News-App-FE',
+    backendRepo: 'https://github.com/hajjinni/News-App-BE',
+    frontendDeployedUrl: 'https://app-newsi.netlify.app/login',
+    backendDeployedUrl: 'https://news-app-be-dfk9.onrender.com',
   },
   {
-    title: 'User Authentication API',
+    title: 'User Authentication System',
     preview: 'SecureAuth',
     description:
       'A secure full-stack authentication system featuring user login, registration, and password reset with email verification using React, Node.js, and JWT authentication.',
-    highlights: [
-
-      'Implemented secure password reset workflows with email verification, JWT authentication, and bcrypt-based password encryption.',
-      'Developed responsive React frontend interfaces integrated with Node.js and Express.js backend APIs for seamless authentication flows.',
-      'Enhanced application security and reliability using protected routes, token validation, and environment-based configuration management.',
+       techStack: [
+    'React',
+    'Node.js',
+    'Express',
+    'MongoDB',
+    'JWT',
+    'bcrypt',
+    'Nodemailer',
+    'Render',
+  ],
+      highlights: [
+     'Built secure authentication workflows including user registration, login, email verification, and password reset.',
+    'Implemented JWT authentication, bcrypt password hashing, protected routes, and token validation for enhanced security.',
+    'Developed a responsive React frontend integrated with RESTful Express APIs and deployed using Netlify and Render.',
     ],
-    link: 'https://password-reseti.netlify.app/',
-    linkLabel: 'Live Demo2',
-  },
-  {
-    title: 'Recipe Finder website',
-    preview: 'Recipe App',
-    description:
-      ' A responsive recipe discovery application that allows users to search, explore, and view detailed meal recipes with an interactive and user-friendly interface.',
-    highlights: [
-      'Integrated external meal APIs to provide dynamic recipe search, category filtering, and detailed cooking instructions.',
-      'Built responsive React.js interfaces with reusable components, state management, and smooth navigation workflows.',
-      'Optimized user experience with error handling, loading states, and responsive layouts using modern CSS and Tailwind styling.',
-    ],
-    link: 'https://recipel-app.netlify.app/',
-    linkLabel: 'Live Demo3',
+    frontendRepo: 'https://github.com/hajjinni/password-reset-FE',
+    backendRepo: 'https://github.com/hajjinni/password-reset',
+    frontendDeployedUrl: 'https://password-reseti.netlify.app/',
+    backendDeployedUrl: 'https://password-reset-2iwb.onrender.com',
   },
   {
     title: 'E-Commerce Platform',
@@ -261,6 +271,10 @@ export const projects = [
       'Built product catalog filtering, seller listings, and order tracking for a real marketplace experience.',
       'Deployed frontend to Netlify and backend API to Render with secure environment management.',
     ],
+    frontendRepo: 'https://github.com/hajjinni/E-Commerce-App-FE',
+    backendRepo: 'https://github.com/hajjinni/E-Commerce-App-BE',
+    frontendDeployedUrl: 'https://ecommerceappi.netlify.app/',
+    backendDeployedUrl: 'https://e-commerce-app-o289.onrender.com/'
   },
 ];
 
@@ -319,6 +333,10 @@ export const contactLinks = [
   { label: 'hajjishaik86@gmail.com', href: 'mailto:hajjishaik86@gmail.com' },
   { label: '+91 76708 37587', href: 'tel:+917670837587' },
   {
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/hajjinni-shaik-75ab6a40b',
+  },
+  {
     label: 'GitHub',
     href: 'https://github.com/hajjinni',
   },
@@ -337,6 +355,12 @@ export const contactDetails = [
     label: '+91 7670837587',
     href: 'tel:+917670837587',
   },
+    {
+    index: '03',
+    title: 'LinkedIn',
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/hajjinni-shaik-75ab6a40b',
+  },
   {
     index: '04',
     title: 'GitHub',
@@ -347,6 +371,11 @@ export const contactDetails = [
 
 export const socialLinks = [
   { label: 'GitHub', short: 'gh', href: 'https://github.com/hajjinni' },
+  {
+    label: 'LinkedIn',
+    short: 'in',
+    href: 'https://www.linkedin.com/in/hajjinni-shaik-75ab6a40b',
+  },
   { label: 'Mail', short: '@', href: 'mailto:hajjishaik86@gmail.com' },
 ];
 
