@@ -232,7 +232,7 @@ export const projects = [
   ],
     frontendRepo: 'https://github.com/hajjinni/News-App-FE',
     backendRepo: 'https://github.com/hajjinni/News-App-BE',
-    frontendDeployedUrl: 'https://app-newsi.netlify.app/login',
+    frontendDeployedUrl: 'https://app-newsi.netlify.app/',
     backendDeployedUrl: 'https://news-app-be-dfk9.onrender.com',
   },
   {
